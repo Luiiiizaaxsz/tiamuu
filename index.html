@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+
+</head>
+<body>
+
+
+        <style>
+            button.botao{
+                border-radius: 10px;
+                border: none;
+                padding: 10px;
+                color: rgb(4, 2, 0);
+                background-color: rgb(185, 112, 178);
+                font-family: "Poppins";
+
+
+               
+            }
+
+            body{
+                display: flex;
+                align-content: center;
+                justify-content: center;
+                padding: 50px;
+                background-color: rgb(248, 246, 245);
+                
+                
+            }
+
+  
+
+.heart {
+    position: fixed;
+    color: red;
+    font-size: 1.5rem;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform: translateY(105vh);
+    }
+}
+
+
+
+  
+
+        </style>
+</body>
+    
+    <button class="botao">Clique nesse botão</button>
+    
+
+    <script>
+        let botao = document.querySelector(".botao")
+    botao.addEventListener("click", function(){
+        document.querySelector(".botao").style.backgroundColor = "#8B0000";
+        document.querySelector(".botao").style.transition= "0.8s";
+        document.querySelector(".botao").style.fontFamily= "Poppins";
+        document.querySelector(".botao").style.padding= " 10px 10px 250px";
+        botao.textContent ="Eu te amooo muito, Meu amor!";
+        document.querySelector(".botao").style.color="white";
+        document.body.style.backgroundColor = "pink";
+        document.querySelector(".botao").style.position = "relative";
+        const img = document.createElement("img");
+img.src = "gato.png";
+img.style.width = "140px";
+
+img.style.position = "absolute";
+img.style.bottom = "20px"; // controla onde fica
+img.style.left = "50%";
+img.style.top = "70px";
+img.style.transform = "translateX(-50%)";
+
+botao.appendChild(img);
+        
+
+   
+
+const heartCreate = () =>{
+    const heart = document.createElement
+    ('div');
+    heart.classList.add('heart');
+    heart.innerText = "❤️";
+    heart.style.left= Math.random()*
+    500 + "vw";
+    heart.style.top = "-10px";
+    document.body.appendChild(heart);
+}
+
+    setInterval(heartCreate, 20);
+
+
+ });
+  
+
+
+
+    
+
+
+    
+  
+
+
+
+
+
+   
+    </script>
+
+
+
+
+</html>
